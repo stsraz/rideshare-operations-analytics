@@ -1,0 +1,985 @@
+SYNTHETIC RIDESHARE DEMONSTRATION DATA
+======================================
+This file contains 20 entirely fictional ride records created for portfolio/testing purposes.
+It contains no actual passenger, account, trip, pickup, or dropoff information.
+The record layout is modeled on ride entries in the source master file; non-ride entries such as promotions are excluded.
+
+==============================
+Scraped At: 2026-11-05 02:22:00
+==============================
+    UberX • Nov 3, 2026 • 5:35 PM
+    Upfront fare: $16.45
+    Your earnings
+    $26.45
+    Added tip
+    $10.00
+    Rider payment
+    $28.29
+    Uber Service Fee: $3.15
+    Insurance and other fees: $8.69
+    Rider fare before $0.00 promo: $28.29
+    Duration
+    23 min 8 sec
+    Distance
+    8.33 mi
+    Synthetic Pickup A, Denver Metro, CO
+    Synthetic Dropoff A, Denver Metro, CO
+    3 points earned
+    $10.00 tip included
+    Your earnings
+        Fare
+        $16.45
+        Tip
+        $10.00
+        Your earnings
+        $26.45
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $28.29
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$8.26
+        Amount Uber kept
+        -$3.15
+        Earnings from fares
+        $16.45
+        Tips
+        Always 100% yours
+        +$10.00
+        Your total earnings
+        Including tips
+        $26.45
+    Upfront Fare: $16.45
+    Upfront Fare
+        Fare
+        $16.45
+        Total
+        $16.45
+==============================
+Scraped At: 2026-11-05 05:06:00
+==============================
+    UberX • Nov 3, 2026 • 5:52 PM
+    Upfront fare: $17.46
+    Your earnings
+    $27.46
+    Added tip
+    $10.00
+    Rider payment
+    $34.67
+    Uber Service Fee: $8.26
+    Insurance and other fees: $8.95
+    Rider fare before $0.00 promo: $34.67
+    Duration
+    10 min 35 sec
+    Distance
+    13.47 mi
+    Synthetic Pickup B, Denver Metro, CO
+    Synthetic Dropoff B, Denver Metro, CO
+    3 points earned
+    $10.00 tip included
+    Your earnings
+        Fare
+        $17.46
+        Tip
+        $10.00
+        Your earnings
+        $27.46
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $34.67
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$8.52
+        Amount Uber kept
+        -$8.26
+        Earnings from fares
+        $17.46
+        Tips
+        Always 100% yours
+        +$10.00
+        Your total earnings
+        Including tips
+        $27.46
+    Upfront Fare: $17.46
+    Upfront Fare
+        Fare
+        $17.46
+        Total
+        $17.46
+==============================
+Scraped At: 2026-11-05 08:52:00
+==============================
+    UberX • Nov 3, 2026 • 6:31 PM
+    Upfront fare: $12.56
+    Your earnings
+    $12.56
+    Added tip
+    $0.00
+    Rider payment
+    $24.33
+    Uber Service Fee: $3.82
+    Insurance and other fees: $7.95
+    Rider fare before $0.00 promo: $24.33
+    Duration
+    22 min 48 sec
+    Distance
+    8.40 mi
+    Synthetic Pickup C, Denver Metro, CO
+    Synthetic Dropoff C, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $12.56
+        Your earnings
+        $12.56
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $24.33
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$7.52
+        Amount Uber kept
+        -$3.82
+        Your earnings
+        $12.56
+    Upfront Fare: $12.56
+    Upfront Fare
+        Fare
+        $12.56
+        Total
+        $12.56
+==============================
+Scraped At: 2026-11-05 05:42:00
+==============================
+    UberX • Nov 3, 2026 • 7:43 PM
+    Upfront fare: $20.69
+    Your earnings
+    $23.69
+    Added tip
+    $3.00
+    Rider payment
+    $43.69
+    Uber Service Fee: $11.63
+    Insurance and other fees: $11.37
+    Rider fare before $0.00 promo: $43.69
+    Duration
+    27 min 53 sec
+    Distance
+    10.64 mi
+    Synthetic Pickup D, Denver Metro, CO
+    Synthetic Dropoff D, Denver Metro, CO
+    3 points earned
+    $3.00 tip included
+    Your earnings
+        Fare
+        $20.69
+        Tip
+        $3.00
+        Your earnings
+        $23.69
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $43.69
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$10.94
+        Amount Uber kept
+        -$11.63
+        Earnings from fares
+        $20.69
+        Tips
+        Always 100% yours
+        +$3.00
+        Your total earnings
+        Including tips
+        $23.69
+    Upfront Fare: $20.69
+    Upfront Fare
+        Fare
+        $20.69
+        Total
+        $20.69
+==============================
+Scraped At: 2026-11-05 04:57:00
+==============================
+    UberX • Nov 3, 2026 • 7:33 PM
+    Upfront fare: $14.18
+    Your earnings
+    $16.18
+    Added tip
+    $2.00
+    Rider payment
+    $31.36
+    Uber Service Fee: $6.01
+    Insurance and other fees: $11.17
+    Rider fare before $0.00 promo: $31.36
+    Duration
+    32 min 10 sec
+    Distance
+    8.40 mi
+    Synthetic Pickup E, Denver Metro, CO
+    Synthetic Dropoff E, Denver Metro, CO
+    3 points earned
+    $2.00 tip included
+    Your earnings
+        Fare
+        $14.18
+        Tip
+        $2.00
+        Your earnings
+        $16.18
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $31.36
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$10.74
+        Amount Uber kept
+        -$6.01
+        Earnings from fares
+        $14.18
+        Tips
+        Always 100% yours
+        +$2.00
+        Your total earnings
+        Including tips
+        $16.18
+    Upfront Fare: $14.18
+    Upfront Fare
+        Fare
+        $14.18
+        Total
+        $14.18
+==============================
+Scraped At: 2026-11-05 10:57:00
+==============================
+    UberX • Nov 3, 2026 • 8:40 PM
+    Upfront fare: $34.52
+    Your earnings
+    $34.52
+    Added tip
+    $0.00
+    Rider payment
+    $63.28
+    Uber Service Fee: $23.78
+    Insurance and other fees: $4.98
+    Rider fare before $0.00 promo: $63.28
+    Duration
+    23 min 43 sec
+    Distance
+    24.27 mi
+    Synthetic Pickup A, Denver Metro, CO
+    Synthetic Dropoff A, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $34.52
+        Your earnings
+        $34.52
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $63.28
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$4.55
+        Amount Uber kept
+        -$23.78
+        Your earnings
+        $34.52
+    Upfront Fare: $34.52
+    Upfront Fare
+        Fare
+        $34.52
+        Total
+        $34.52
+==============================
+Scraped At: 2026-11-05 09:12:00
+==============================
+    UberX • Nov 3, 2026 • 9:31 PM
+    Upfront fare: $20.47
+    Your earnings
+    $30.47
+    Added tip
+    $10.00
+    Rider payment
+    $42.60
+    Uber Service Fee: $10.35
+    Insurance and other fees: $11.78
+    Rider fare before $0.00 promo: $42.60
+    Duration
+    38 min 9 sec
+    Distance
+    13.33 mi
+    Synthetic Pickup B, Denver Metro, CO
+    Synthetic Dropoff B, Denver Metro, CO
+    3 points earned
+    $10.00 tip included
+    Your earnings
+        Fare
+        $20.47
+        Tip
+        $10.00
+        Your earnings
+        $30.47
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $42.60
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$11.35
+        Amount Uber kept
+        -$10.35
+        Earnings from fares
+        $20.47
+        Tips
+        Always 100% yours
+        +$10.00
+        Your total earnings
+        Including tips
+        $30.47
+    Upfront Fare: $20.47
+    Upfront Fare
+        Fare
+        $20.47
+        Total
+        $20.47
+==============================
+Scraped At: 2026-11-05 08:39:00
+==============================
+    UberX • Nov 3, 2026 • 10:51 PM
+    Upfront fare: $7.69
+    Your earnings
+    $12.69
+    Added tip
+    $5.00
+    Rider payment
+    $18.53
+    Uber Service Fee: $2.50
+    Insurance and other fees: $8.34
+    Rider fare before $0.00 promo: $18.53
+    Duration
+    16 min 9 sec
+    Distance
+    3.25 mi
+    Synthetic Pickup C, Denver Metro, CO
+    Synthetic Dropoff C, Denver Metro, CO
+    3 points earned
+    $5.00 tip included
+    Your earnings
+        Fare
+        $7.69
+        Tip
+        $5.00
+        Your earnings
+        $12.69
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $18.53
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$7.91
+        Amount Uber kept
+        -$2.50
+        Earnings from fares
+        $7.69
+        Tips
+        Always 100% yours
+        +$5.00
+        Your total earnings
+        Including tips
+        $12.69
+    Upfront Fare: $7.69
+    Upfront Fare
+        Fare
+        $7.69
+        Total
+        $7.69
+==============================
+Scraped At: 2026-11-05 08:22:00
+==============================
+    UberX • Nov 3, 2026 • 11:04 PM
+    Upfront fare: $27.00
+    Your earnings
+    $29.00
+    Added tip
+    $2.00
+    Rider payment
+    $65.54
+    Uber Service Fee: $26.62
+    Insurance and other fees: $11.92
+    Rider fare before $0.00 promo: $65.54
+    Duration
+    38 min 0 sec
+    Distance
+    11.90 mi
+    Synthetic Pickup D, Denver Metro, CO
+    Synthetic Dropoff D, Denver Metro, CO
+    3 points earned
+    $2.00 tip included
+    Your earnings
+        Fare
+        $27.00
+        Tip
+        $2.00
+        Your earnings
+        $29.00
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $65.54
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$11.49
+        Amount Uber kept
+        -$26.62
+        Earnings from fares
+        $27.00
+        Tips
+        Always 100% yours
+        +$2.00
+        Your total earnings
+        Including tips
+        $29.00
+    Upfront Fare: $27.00
+    Upfront Fare
+        Fare
+        $27.00
+        Total
+        $27.00
+==============================
+Scraped At: 2026-11-05 08:18:00
+==============================
+    UberX • Nov 3, 2026 • 11:40 PM
+    Upfront fare: $17.19
+    Your earnings
+    $19.19
+    Added tip
+    $2.00
+    Rider payment
+    $31.66
+    Uber Service Fee: $7.50
+    Insurance and other fees: $6.97
+    Rider fare before $0.00 promo: $31.66
+    Duration
+    10 min 7 sec
+    Distance
+    9.43 mi
+    Synthetic Pickup E, Denver Metro, CO
+    Synthetic Dropoff E, Denver Metro, CO
+    3 points earned
+    $2.00 tip included
+    Your earnings
+        Fare
+        $17.19
+        Tip
+        $2.00
+        Your earnings
+        $19.19
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $31.66
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$6.54
+        Amount Uber kept
+        -$7.50
+        Earnings from fares
+        $17.19
+        Tips
+        Always 100% yours
+        +$2.00
+        Your total earnings
+        Including tips
+        $19.19
+    Upfront Fare: $17.19
+    Upfront Fare
+        Fare
+        $17.19
+        Total
+        $17.19
+==============================
+Scraped At: 2026-11-05 12:27:00
+==============================
+    UberX • Nov 3, 2026 • 11:54 PM
+    Upfront fare: $41.50
+    Your earnings
+    $41.50
+    Added tip
+    $0.00
+    Rider payment
+    $92.14
+    Uber Service Fee: $42.17
+    Insurance and other fees: $8.47
+    Rider fare before $0.00 promo: $92.14
+    Duration
+    36 min 13 sec
+    Distance
+    21.66 mi
+    Synthetic Pickup A, Denver Metro, CO
+    Synthetic Dropoff A, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $41.50
+        Your earnings
+        $41.50
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $92.14
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$8.04
+        Amount Uber kept
+        -$42.17
+        Your earnings
+        $41.50
+    Upfront Fare: $41.50
+    Upfront Fare
+        Fare
+        $41.50
+        Total
+        $41.50
+==============================
+Scraped At: 2026-11-05 12:29:00
+==============================
+    UberX • Nov 4, 2026 • 12:52 AM
+    Upfront fare: $11.61
+    Your earnings
+    $11.61
+    Added tip
+    $0.00
+    Rider payment
+    $27.14
+    Uber Service Fee: $10.18
+    Insurance and other fees: $5.35
+    Rider fare before $0.00 promo: $27.14
+    Duration
+    13 min 45 sec
+    Distance
+    7.11 mi
+    Synthetic Pickup B, Denver Metro, CO
+    Synthetic Dropoff B, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $11.61
+        Your earnings
+        $11.61
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $27.14
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$4.92
+        Amount Uber kept
+        -$10.18
+        Your earnings
+        $11.61
+    Upfront Fare: $11.61
+    Upfront Fare
+        Fare
+        $11.61
+        Total
+        $11.61
+==============================
+Scraped At: 2026-11-05 11:13:00
+==============================
+    UberX • Nov 4, 2026 • 2:07 AM
+    Upfront fare: $28.14
+    Your earnings
+    $28.14
+    Added tip
+    $0.00
+    Rider payment
+    $61.59
+    Uber Service Fee: $19.42
+    Insurance and other fees: $14.03
+    Rider fare before $0.00 promo: $61.59
+    Duration
+    31 min 27 sec
+    Distance
+    16.90 mi
+    Synthetic Pickup C, Denver Metro, CO
+    Synthetic Dropoff C, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $28.14
+        Your earnings
+        $28.14
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $61.59
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$13.60
+        Amount Uber kept
+        -$19.42
+        Your earnings
+        $28.14
+    Upfront Fare: $28.14
+    Upfront Fare
+        Fare
+        $28.14
+        Total
+        $28.14
+==============================
+Scraped At: 2026-11-05 16:22:00
+==============================
+    UberX • Nov 4, 2026 • 1:07 AM
+    Upfront fare: $35.90
+    Your earnings
+    $35.90
+    Added tip
+    $0.00
+    Rider payment
+    $60.69
+    Uber Service Fee: $10.62
+    Insurance and other fees: $14.17
+    Rider fare before $0.00 promo: $60.69
+    Duration
+    13 min 28 sec
+    Distance
+    21.70 mi
+    Synthetic Pickup D, Denver Metro, CO
+    Synthetic Dropoff D, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $35.90
+        Your earnings
+        $35.90
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $60.69
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$13.74
+        Amount Uber kept
+        -$10.62
+        Your earnings
+        $35.90
+    Upfront Fare: $35.90
+    Upfront Fare
+        Fare
+        $35.90
+        Total
+        $35.90
+==============================
+Scraped At: 2026-11-05 16:50:00
+==============================
+    UberX • Nov 4, 2026 • 1:32 AM
+    Upfront fare: $17.96
+    Your earnings
+    $17.96
+    Added tip
+    $0.00
+    Rider payment
+    $37.96
+    Uber Service Fee: $10.17
+    Insurance and other fees: $9.83
+    Rider fare before $0.00 promo: $37.96
+    Duration
+    40 min 9 sec
+    Distance
+    11.63 mi
+    Synthetic Pickup E, Denver Metro, CO
+    Synthetic Dropoff E, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $17.96
+        Your earnings
+        $17.96
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $37.96
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$9.40
+        Amount Uber kept
+        -$10.17
+        Your earnings
+        $17.96
+    Upfront Fare: $17.96
+    Upfront Fare
+        Fare
+        $17.96
+        Total
+        $17.96
+==============================
+Scraped At: 2026-11-05 12:21:00
+==============================
+    UberX • Nov 4, 2026 • 2:25 AM
+    Upfront fare: $18.27
+    Your earnings
+    $28.27
+    Added tip
+    $10.00
+    Rider payment
+    $34.77
+    Uber Service Fee: $9.34
+    Insurance and other fees: $7.16
+    Rider fare before $0.00 promo: $34.77
+    Duration
+    11 min 39 sec
+    Distance
+    14.90 mi
+    Synthetic Pickup A, Denver Metro, CO
+    Synthetic Dropoff A, Denver Metro, CO
+    3 points earned
+    $10.00 tip included
+    Your earnings
+        Fare
+        $18.27
+        Tip
+        $10.00
+        Your earnings
+        $28.27
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $34.77
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$6.73
+        Amount Uber kept
+        -$9.34
+        Earnings from fares
+        $18.27
+        Tips
+        Always 100% yours
+        +$10.00
+        Your total earnings
+        Including tips
+        $28.27
+    Upfront Fare: $18.27
+    Upfront Fare
+        Fare
+        $18.27
+        Total
+        $18.27
+==============================
+Scraped At: 2026-11-05 15:34:00
+==============================
+    UberX • Nov 4, 2026 • 3:26 AM
+    Upfront fare: $29.09
+    Your earnings
+    $36.09
+    Added tip
+    $7.00
+    Rider payment
+    $67.40
+    Uber Service Fee: $26.95
+    Insurance and other fees: $11.36
+    Rider fare before $0.00 promo: $67.40
+    Duration
+    13 min 56 sec
+    Distance
+    23.01 mi
+    Synthetic Pickup B, Denver Metro, CO
+    Synthetic Dropoff B, Denver Metro, CO
+    3 points earned
+    $7.00 tip included
+    Your earnings
+        Fare
+        $29.09
+        Tip
+        $7.00
+        Your earnings
+        $36.09
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $67.40
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$10.93
+        Amount Uber kept
+        -$26.95
+        Earnings from fares
+        $29.09
+        Tips
+        Always 100% yours
+        +$7.00
+        Your total earnings
+        Including tips
+        $36.09
+    Upfront Fare: $29.09
+    Upfront Fare
+        Fare
+        $29.09
+        Total
+        $29.09
+==============================
+Scraped At: 2026-11-05 18:54:00
+==============================
+    UberX • Nov 4, 2026 • 3:38 AM
+    Upfront fare: $34.38
+    Your earnings
+    $34.38
+    Added tip
+    $0.00
+    Rider payment
+    $56.82
+    Uber Service Fee: $10.43
+    Insurance and other fees: $12.01
+    Rider fare before $0.00 promo: $56.82
+    Duration
+    12 min 5 sec
+    Distance
+    22.39 mi
+    Synthetic Pickup C, Denver Metro, CO
+    Synthetic Dropoff C, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $34.38
+        Your earnings
+        $34.38
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $56.82
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$11.58
+        Amount Uber kept
+        -$10.43
+        Your earnings
+        $34.38
+    Upfront Fare: $34.38
+    Upfront Fare
+        Fare
+        $34.38
+        Total
+        $34.38
+==============================
+Scraped At: 2026-11-05 17:03:00
+==============================
+    UberX • Nov 4, 2026 • 4:40 AM
+    Upfront fare: $30.07
+    Your earnings
+    $30.07
+    Added tip
+    $0.00
+    Rider payment
+    $58.12
+    Uber Service Fee: $18.05
+    Insurance and other fees: $10.00
+    Rider fare before $0.00 promo: $58.12
+    Duration
+    11 min 57 sec
+    Distance
+    22.25 mi
+    Synthetic Pickup D, Denver Metro, CO
+    Synthetic Dropoff D, Denver Metro, CO
+    3 points earned
+    Your earnings
+        Fare
+        $30.07
+        Your earnings
+        $30.07
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $58.12
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$9.57
+        Amount Uber kept
+        -$18.05
+        Your earnings
+        $30.07
+    Upfront Fare: $30.07
+    Upfront Fare
+        Fare
+        $30.07
+        Total
+        $30.07
+==============================
+Scraped At: 2026-11-05 17:44:00
+==============================
+    UberX • Nov 4, 2026 • 4:25 AM
+    Upfront fare: $24.28
+    Your earnings
+    $27.28
+    Added tip
+    $3.00
+    Rider payment
+    $45.47
+    Uber Service Fee: $15.85
+    Insurance and other fees: $5.34
+    Rider fare before $0.00 promo: $45.47
+    Duration
+    23 min 14 sec
+    Distance
+    20.50 mi
+    Synthetic Pickup E, Denver Metro, CO
+    Synthetic Dropoff E, Denver Metro, CO
+    3 points earned
+    $3.00 tip included
+    Your earnings
+        Fare
+        $24.28
+        Tip
+        $3.00
+        Your earnings
+        $27.28
+    More details
+    Customer Fare Breakdown
+        Total customer fare
+        $45.47
+        Government and third-party fees
+        -$0.43
+        Estimated commercial auto insurance and operational expenses
+        -$4.91
+        Amount Uber kept
+        -$15.85
+        Earnings from fares
+        $24.28
+        Tips
+        Always 100% yours
+        +$3.00
+        Your total earnings
+        Including tips
+        $27.28
+    Upfront Fare: $24.28
+    Upfront Fare
+        Fare
+        $24.28
+        Total
+        $24.28
