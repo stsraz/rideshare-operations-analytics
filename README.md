@@ -224,32 +224,32 @@ AI-generated suggestions are treated as proposals rather than authoritative answ
 
 ## Repository Contents
 
-Suggested public repository structure:
+Current repository structure:
 
 ```text
 rideshare-operations-analytics/
 |
 |-- README.md
 |-- LICENSE
-|-- .gitignore
 |
 |-- src/
-|   `-- RideParser.bas
+|   |-- modDevRideParser.bas
+|   `-- modRideData.bas
 |
 |-- sample-data/
-|   |-- synthetic_rides_20.txt
 |   |-- dev_parsed_rides.csv
-|   `-- dev_rejected_rides.csv
+|   |-- dev_rejected_rides.csv
+|   `-- dev_rides.txt
 |
 |-- workbook/
 |   `-- Rideshare Analytics Demo.xlsm
 |
 |-- screenshots/
-|   |-- dashboard-overview.png
-|   `-- summary-and-validation.png
+|   |-- structured-data-view.png
+|   `-- summary-overview.png
 |
 `-- documentation/
-    `-- validation.md
+    `-- data-workflow.md
 ```
 
 Only sanitized or synthetic demonstration data should be included publicly.
